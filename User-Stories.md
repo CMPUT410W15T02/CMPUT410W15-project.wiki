@@ -1,6 +1,6 @@
 ## Part 1
 
-### Server
+### Server - Frank
    - As a server admin, images can be hosted on my server.
    - As a server admin, I want to host multiple authors on my server
    - As a server admin, I want to be able add, modify, and remove
@@ -11,27 +11,27 @@
 
 
 ### Author
-   - **Creation of posts**
+   - **Creation of posts** - Sasha 
    - As an author I want to make posts.
    - As an author, posts I create can link to images.
    - As an author, posts I make can be in simple plain text
    - As an author, posts I make can be in markdown (commonMark is good)
    - As an author, I want to delete my own posts.
-   - **Author Functionality**
+   - **Author Functionality** - David
    - As an author, I want to befriend local authors
    - As an author, I want to feel safe about sharing images and
      posts with my friends -- images should not publicly accessible
      without authentication.
    - As an author, I want to know if I have friend requests.
    - As an author, I want to comment on posts that I can access
-   - **Author web functionality**
+   - **Author web functionality** - Rooshil
    - As an author, I want to be able to use my web-browser to manage
      my profile
    - As an author, I want to be able to use my web-browser to manage/author
      my posts
    - As an author, I want to pull in my github activity to my "stream"
    - As an author, I want to post posts to my "stream"
-   - **Post creation and privacy**
+   - **Post creation and privacy** - Tarek
    - As an author, other authors cannot modify my data
    - As an author, posts I create be private to me
    - As an author, posts I create be private to another author
