@@ -1,4 +1,5 @@
 Tables
+
 Posts - (post, id, title, author, date, privacy)
 
 comments - (postid, id, body, author, date)
