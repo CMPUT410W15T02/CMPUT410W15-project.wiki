@@ -37,8 +37,6 @@
    - As an author I should be able to browse the public posts of everyone
    - As an author I should be able to browse the posts of others depending on my status
    - **sep**
-
-
    - As an author, posts I create be private to me
    - As an author, posts I create be private to another author
    - As an author, posts I create be private to only friends on my host
