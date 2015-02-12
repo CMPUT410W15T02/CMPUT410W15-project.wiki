@@ -16,7 +16,7 @@
    - As an author, posts I make can be in simple plain text
    - As an author, posts I make can be in markdown (commonMark is good)
    - As an author, I want to delete my own posts.
-sep
+   - sep
    - As an author, I want to pull in my github activity to my "stream"
    - As an author, I want to post posts to my "stream"
    - As an author, I want to befriend local authors
@@ -32,7 +32,7 @@ sep
    - As an author, I want to know if I have friend requests.
    - As an author I should be able to browse the public posts of everyone
    - As an author I should be able to browse the posts of others depending on my status
-sep
+   - sep
    - As an author, posts I create be private to me
    - As an author, posts I create be private to another author
    - As an author, posts I create be private to only friends on my host
