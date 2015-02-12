@@ -16,23 +16,27 @@
    - As an author, posts I make can be in simple plain text
    - As an author, posts I make can be in markdown (commonMark is good)
    - As an author, I want to delete my own posts.
-   - sep
-   - As an author, I want to pull in my github activity to my "stream"
-   - As an author, I want to post posts to my "stream"
+   - **sep**
+
    - As an author, I want to befriend local authors
    - As an author, I want to feel safe about sharing images and
      posts with my friends -- images should not publicly accessible
      without authentication.
+   - **sep**
    - As an author, I want to be able to use my web-browser to manage
      my profile
    - As an author, I want to be able to use my web-browser to manage/author
      my posts
+   - As an author, I want to pull in my github activity to my "stream"
+   - As an author, I want to post posts to my "stream"
+   - **sep**
    - As an author, other authors cannot modify my data
    - As an author, I want to comment on posts that I can access
    - As an author, I want to know if I have friend requests.
+   - **sep**
    - As an author I should be able to browse the public posts of everyone
    - As an author I should be able to browse the posts of others depending on my status
-   - sep
+   - **sep**
    - As an author, posts I create be private to me
    - As an author, posts I create be private to another author
    - As an author, posts I create be private to only friends on my host
