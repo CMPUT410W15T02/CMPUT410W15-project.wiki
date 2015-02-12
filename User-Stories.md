@@ -15,22 +15,17 @@
    - As an author, posts I create can link to images.
    - As an author, posts I create be private to me
    - As an author, posts I create be private to another author
-   - As an author, posts I create be private to my friends
-   - As an author, posts I create be private to friends of friends
    - As an author, posts I create be private to only friends on my host
    - As an author, posts I create can be public
    - As an author, posts I make can be in simple plain text
    - As an author, posts I make can be in markdown (commonMark is good)
-   - As an author, I want a consistent identity per server
    - As an author, I want to pull in my github activity to my "stream"
    - As an author, I want to post posts to my "stream"
    - As an author, I want to delete my own posts.
    - As an author, I want to befriend local authors
-   - As an author, I want to befriend remote authors
    - As an author, I want to feel safe about sharing images and
      posts with my friends -- images should not publicly accessible
      without authentication.
-   - As an author, I want un-befriend local and remote authors
    - As an author, I want to be able to use my web-browser to manage
      my profile
    - As an author, I want to be able to use my web-browser to manage/author
@@ -64,3 +59,8 @@
      connections that are not authenticated!
 
 ### Author
+   - As an author, posts I create be private to my friends
+   - As an author, posts I create be private to friends of friends
+   - As an author, I want a consistent identity per server
+   - As an author, I want to befriend remote authors
+   - As an author, I want un-befriend local and remote authors
