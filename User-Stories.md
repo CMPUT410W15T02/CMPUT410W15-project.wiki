@@ -57,3 +57,10 @@
    - As an author, I want to know if I have friend requests.
    - As an author I should be able to browse the public posts of everyone
    - As an author I should be able to browse the posts of others depending on my status
+
+## Part 2
+
+### Server
+
+
+### Author
