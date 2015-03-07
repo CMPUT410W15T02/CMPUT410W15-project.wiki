@@ -128,4 +128,4 @@ This URL only accepts the POST method. It must be accompanied with a JSON object
         }
     }
 
-Upon success, the service will respond with a 200 OK response.
+Upon success, the service will respond with a 200 OK response. It will create a friend request from "FRIEND REQUESTER" to "FRIEND". The friendship will not be established until "FRIEND" accepts "FRIEND REQUESTER"'s request.
