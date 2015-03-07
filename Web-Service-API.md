@@ -1,0 +1,131 @@
+All responses that contain a list of posts will be in the following format:
+
+    [
+        {
+            "origin": "",
+            "description: "",
+            "pubDate": "",
+            "title":
+            "author": {
+                "url": "",
+                "host": "",
+                "displayname": "",
+                "id": "",
+            },
+            "comments": [
+                {
+                    "author": {
+                        "id": "",
+                        "host": "",
+                        "displayname": ""
+                    },
+                    "comment": "",
+                    "pubDate": "",
+                    "guid": ""
+                }, ...
+            ],
+            "content": "",
+            "source": "",
+            "visibility": "",
+            "guid": "",
+            "content-type": "",
+            "categories": []
+        }, ...
+    ]
+---
+
+The following URLs are supported by the service API:
+
+---
+
+    http://localhost:8000/api/author/posts
+
+This URL only accepts the GET method. If logged in, the service will return a list of posts that are visible to the currently authenticated user. 
+
+---
+
+    http://localhost:8000/api/posts
+
+This URL only accepts the GET method. The service will return a list of all public posts.
+
+---
+
+    http://localhost:8000/api/author/{AUTHOR_ID}/posts
+
+This URL only accepts the GET method. If logged in, the service will return a list of all posts made by AUTHOR_ID that are visible to the currently authenticated user.
+
+---
+
+    http://localhost:8000/api/posts/{POST_ID}
+
+This URL only accepts the GET method. It returns a list with a single post with the ID  specified in POST_ID.
+
+---
+
+    http://localhost:8000/api/friends/{FRIEND 1 ID}/{FRIEND 2 ID}
+
+This URL only accepts the POST method. It responds with whether FRIEND 1 and FRIEND 2 are friends, and the response is in the following format:
+
+    {
+        "query": "friends",
+        "friends": [
+            "FRIEND 1 ID",
+            "FRIEND 2 ID"
+        ],
+        "areFriends": "YES"        # Or "NO"
+    }
+
+In the case that at least one of the two IDs do not exist, the "areFriends" field will return "NO"
+
+---
+
+    http://localhost:8000/api/friends/{AUTHOR ID}
+
+This URL only accepts the POST method. It must be accompanied with a JSON object in the following format:
+
+    {
+        "query": "friends",
+        "author": "AUTHOR_ID"
+        "authors": [
+            "AUTHOR 1 ID",
+            "AUTHOR 2 ID",
+            ...
+        ]
+    }
+
+The service will respond with a JSON object that lists the IDs of the authors in the "authors" list that are friends with "author". The response will be in the following format:
+
+    {
+        "query": "friends",
+        "author": "AUTHOR_ID",
+        "friends": [
+            "AUTHOR 5 ID",
+            "AUTHOR 8 ID",
+            ...
+        ]
+    }
+
+---
+
+    http://localhost:8000/api/friendrequest
+
+This URL only accepts the POST method. It must be accompanied with a JSON object in the following format:
+
+    {
+        "query": "friendrequest",
+        "author": {
+            "id": "FRIEND REQUESTER ID"
+            "host": "",
+            "displayname": ""
+        },
+        "friend": {
+            "author": {
+                "id": "FRIEND'S ID",
+                "host": "",
+                "displayname": "",
+                "url": ""
+            }
+        }
+    }
+
+Upon success, the service will respond with a 200 OK response.
