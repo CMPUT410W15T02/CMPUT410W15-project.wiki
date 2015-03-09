@@ -129,3 +129,20 @@ This URL only accepts the POST method. It must be accompanied with a JSON object
     }
 
 Upon success, the service will respond with a 200 OK response. It will create a friend request from "FRIEND REQUESTER" to "FRIEND". The friendship will not be established until "FRIEND" accepts "FRIEND REQUESTER"'s request.
+
+---
+
+    http://localhost:8000/api/authors
+
+This URL only accepts the GET method. It returns a list of all authors on the server, in the following format:
+
+    [
+        {
+            "username": "",
+            "url": "",
+            "host": "",
+            "displayname": "",
+            "id": ""
+        },
+        ...
+    ]
