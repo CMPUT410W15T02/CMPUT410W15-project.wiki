@@ -68,11 +68,11 @@ This URL only accepts the POST method. It responds with whether FRIEND 1 and FRI
 
     {
         "query": "friends",
-        "friends": [
+        "authors": [
             "FRIEND 1 ID",
             "FRIEND 2 ID"
         ],
-        "areFriends": "YES"        # Or "NO"
+        "friends": "YES"        # Or "NO"
     }
 
 In the case that at least one of the two IDs do not exist, the "areFriends" field will return "NO"
@@ -119,12 +119,10 @@ This URL only accepts the POST method. It must be accompanied with a JSON object
             "displayname": ""
         },
         "friend": {
-            "author": {
-                "id": "FRIEND'S ID",
-                "host": "",
-                "displayname": "",
-                "url": ""
-            }
+            "id": "FRIEND'S ID",
+            "host": "",
+            "displayname": "",
+            "url": ""
         }
     }
 
