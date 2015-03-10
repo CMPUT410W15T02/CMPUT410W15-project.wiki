@@ -85,7 +85,7 @@ This URL only accepts the POST method. It must be accompanied with a JSON object
 
     {
         "query": "friends",
-        "author": "AUTHOR_ID"
+        "author": "AUTHOR_ID",
         "authors": [
             "AUTHOR 1 ID",
             "AUTHOR 2 ID",
@@ -114,7 +114,7 @@ This URL only accepts the POST method. It must be accompanied with a JSON object
     {
         "query": "friendrequest",
         "author": {
-            "id": "FRIEND REQUESTER ID"
+            "id": "FRIEND REQUESTER ID",
             "host": "",
             "displayname": ""
         },
