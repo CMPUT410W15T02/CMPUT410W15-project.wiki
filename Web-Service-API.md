@@ -144,3 +144,23 @@ This URL only accepts the GET method. It returns a list of all authors on the se
         },
         ...
     ]
+
+---
+
+    http://localhost:8000/api/post
+
+This URL only accepts the POST method. It must be accompanied by a JSON object in the following format:
+
+    {
+        "title": "",
+        "description": "",
+        "content": "",
+        "content-type": "",
+        "author": {
+            "id": "",
+            "host": "",
+            "displayname": ""
+        }
+    }
+
+Upon success, the service will respond with a 200 OK response. It will create a new post in the server with the information supplied in the JSON object.
