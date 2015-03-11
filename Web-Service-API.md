@@ -156,11 +156,6 @@ This URL only accepts the POST method. It must be accompanied by a JSON object i
         "description": "",
         "content": "",
         "content-type": "",
-        "author": {
-            "id": "",
-            "host": "",
-            "displayname": ""
-        }
     }
 
-Upon success, the service will respond with a 200 OK response. It will create a new post in the server with the information supplied in the JSON object.
+Upon success, the service will respond with a 200 OK response. It will create a new post as the currently authenticated user in the server with the information supplied in the JSON object.
