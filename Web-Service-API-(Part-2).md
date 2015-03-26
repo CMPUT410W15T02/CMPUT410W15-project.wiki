@@ -1,3 +1,22 @@
+In order to authenticate to access the API, you must use HTTP Basic Authentication. The authentication header should be as follows:
+
+    Authentication: Basic Zm9vYmFyOnBhc3N3b3Jk
+
+Where Authentication is the header field, Basic is the type of authentication used (which in this case is HTTP Basic Authentication) and Zm9vYmFyOnBhc3N3b3Jk is a base64 encoded string.
+
+The format of the base64 encoded string should follow:
+
+    username:password
+
+Where username is the username of the user attempting to access the server API and password is "testpass".
+
+We recommend adding the header to the request sent to our server's API as follows:
+
+    import base64
+    
+    auth = base64.b64encode(username:password)
+    request.add_header("Authorization", "Basic %s" % auth)
+
 All responses that contain a list of posts will be in the following format:
 
     {
