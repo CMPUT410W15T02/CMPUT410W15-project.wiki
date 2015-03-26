@@ -1,4 +1,4 @@
-To access the webserver running in the VM use the following link: http://cs410.cs.ualberta.ca:41028/
+To access the webserver running in the VM use the following link: localhost:41028
 
 The webserver must be run with the following command: ./manage.py runserver 0.0.0.0:8080
 
