@@ -17,6 +17,8 @@ We recommend adding the header to the request sent to our server's API as follow
     auth = base64.b64encode(username:password)
     request.add_header("Authorization", "Basic %s" % auth)
 
+Without adding this Authorization header field, the API will automatically send an HTTP 401 error and refuse connection until the Authorization header includes the correct information.
+
 All responses that contain a list of posts will be in the following format:
 
     {
