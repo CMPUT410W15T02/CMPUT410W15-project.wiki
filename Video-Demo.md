@@ -19,3 +19,5 @@ no posts, friend request
 8) show view post links
 
 9) delete post (maybe)
+
+10) SOCIAL DISTRIBUTION TITLE CARD WITH EPIC MUSIC
