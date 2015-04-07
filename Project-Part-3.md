@@ -63,25 +63,25 @@ The following URLs are supported by the service API:
 
 ---
 
-    http://cs410.cs.ualberta.ca:41024/api/author/posts
+    http://cs410.cs.ualberta.ca:41024/api/author/posts/
 
 This URL only accepts the GET method. If logged in, the service will return a list of posts that are visible to the currently authenticated user. 
 
 ---
 
-    http://cs410.cs.ualberta.ca:41024/api/posts
+    http://cs410.cs.ualberta.ca:41024/api/posts/
 
 This URL only accepts the GET method. The service will return a list of all public posts.
 
 ---
 
-    http://cs410.cs.ualberta.ca:41024/api/author/{AUTHOR_ID}/posts
+    http://cs410.cs.ualberta.ca:41024/api/author/{AUTHOR_ID}/posts/
 
 This URL only accepts the GET method. If logged in, the service will return a list of all posts made by AUTHOR_ID that are visible to the currently authenticated user.
 
 ---
 
-    http://cs410.cs.ualberta.ca:41024/api/posts/{POST_ID}
+    http://cs410.cs.ualberta.ca:41024/api/posts/{POST_ID}/
 
 This URL accepts the GET, PUT, and POST method. With the GET method, it returns a list with a single post with the ID  specified in POST_ID. With the PUT method, it updates the post with the ID specified in the POST_ID. With the POST method, it creates a new post with the ID specified in the POST_ID. The JSON object must follow the following format: 
 
@@ -94,7 +94,7 @@ This URL accepts the GET, PUT, and POST method. With the GET method, it returns 
 
 ---
 
-    http://cs410.cs.ualberta.ca:41024/api/friends/{FRIEND 1 ID}/{FRIEND 2 ID}
+    http://cs410.cs.ualberta.ca:41024/api/friends/{FRIEND 1 ID}/{FRIEND 2 ID}/
 
 This URL only accepts the GET method. It responds with whether FRIEND 1 and FRIEND 2 are friends, and the response is in the following format:
 
@@ -111,7 +111,7 @@ In the case that at least one of the two IDs do not exist, the "areFriends" fiel
 
 ---
 
-    http://cs410.cs.ualberta.ca:41024/api/friends/{AUTHOR ID}
+    http://cs410.cs.ualberta.ca:41024/api/friends/{AUTHOR ID}/
 
 This URL only accepts the POST method. It must be accompanied with a JSON object in the following format:
 
@@ -139,7 +139,7 @@ The service will respond with a JSON object that lists the IDs of the authors in
 
 ---
 
-    http://cs410.cs.ualberta.ca:41024/api/friendrequest
+    http://cs410.cs.ualberta.ca:41024/api/friendrequest/
 
 This URL only accepts the POST method. It must be accompanied with a JSON object in the following format:
 
@@ -162,7 +162,7 @@ Upon success, the service will respond with a 200 OK response. It will create a 
 
 ---
 
-    http://cs410.cs.ualberta.ca:41024/api/authors
+    http://cs410.cs.ualberta.ca:41024/api/authors/
 
 This URL only accepts the GET method. It returns a list of all authors on the server, in the following format:
 
@@ -179,7 +179,7 @@ This URL only accepts the GET method. It returns a list of all authors on the se
 
 ---
 
-    http://cs410.cs.ualberta.ca:41024/api/post
+    http://cs410.cs.ualberta.ca:41024/api/post/
 
 This URL only accepts the POST method. It must be accompanied by a JSON object in the following format:
 
@@ -191,3 +191,26 @@ This URL only accepts the POST method. It must be accompanied by a JSON object i
     }
 
 Upon success, the service will respond with a 200 OK response. It will create a new post as the currently authenticated user in the server with the information supplied in the JSON object.
+
+---
+
+    http://cs410.cs.ualberta.ca:41024/api/foaf/
+
+This URL only accepts the POST method. It must be accompanied by a JSON object in the following format:
+
+    {
+        "query":"getpost",
+        "id":"",
+        "author":{
+            "id":"",
+            "host":"",
+            "displayname":""
+        },
+        "friends":[
+            "",
+            "",
+            ...
+        ]
+    }
+
+Upon success, the service will respond with a list of the posts created by the author in the ["id"] field. The server will check if that ID is a friend of any of the friends given in the ["friends"] field.
