@@ -1,6 +1,6 @@
 **Links to files**
 
-* [Author's Views](https://github.com/CMPUT410W15T02/CMPUT410W15-project/blob/master/social_distribution/authors/views.py)
+* [Author's Views](https://github.com/CMPUT410W15T02/CMPUT410W15-project/blob/master/social_distribution/authors/views.py#L427)
 * [Post's Views](https://github.com/CMPUT410W15T02/CMPUT410W15-project/blob/master/social_distribution/posts/views.py#L448)
 * [Github Inclusion tag Template](https://github.com/CMPUT410W15T02/CMPUT410W15-project/blob/master/social_distribution/templates/github_template.html)
 * [Post inclusion tag Template](https://github.com/CMPUT410W15T02/CMPUT410W15-project/blob/master/social_distribution/templates/post_template.html)
