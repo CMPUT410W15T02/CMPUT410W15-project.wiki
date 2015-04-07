@@ -8,6 +8,9 @@
 
 **Pages it works on**
 
-* 
+* http://cs410.cs.ualberta.ca:41024
+* http://cs410.cs.ualberta.ca:41024/posts/all
+* http://cs410.cs.ualberta.ca:41024/posts/friends
+* http://cs410.cs.ualberta.ca:41024/author/{AUTHOR_UUID}/posts/
 
 **What it refreshes**
