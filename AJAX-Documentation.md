@@ -14,3 +14,5 @@
 * http://cs410.cs.ualberta.ca:41024/author/{AUTHOR_UUID}/posts/
 
 **What it refreshes**
+
+* The script run on these specific pages (such as [this](https://github.com/CMPUT410W15T02/CMPUT410W15-project/blob/master/social_distribution/templates/authors/index.html) one) 
