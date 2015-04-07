@@ -15,4 +15,4 @@
 
 **What it refreshes**
 
-* The script run on these specific pages (such as [this](https://github.com/CMPUT410W15T02/CMPUT410W15-project/blob/master/social_distribution/templates/authors/index.html) one) 
+* The Javascript run on these specific pages (such as [this](https://github.com/CMPUT410W15T02/CMPUT410W15-project/blob/master/social_distribution/templates/authors/index.html) one) forces the page browser to get data from the specified URLs. These URLs are listed within Django's URL files and call upon functions within their specified views file and return the data to update on page. Upon success of this GET, the Javascript function then uses the HTML DOM to update the specified ID by replacing the current data within that ID with the new data received via the GET method.
