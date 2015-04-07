@@ -1,5 +1,7 @@
 [AJAX Documentation](https://github.com/CMPUT410W15T02/CMPUT410W15-project/wiki/ajax)
 
+[Video Demo](https://github.com/CMPUT410W15T02/CMPUT410W15-project/blob/master/docs/Video%20Demo.mp4)
+
 API Link: https://github.com/CMPUT410W15T02/CMPUT410W15-project/blob/master/social_distribution/posts/api.py
 
 In order to authenticate to access the API, you must use HTTP Basic Authentication. The authentication header should be as follows:
