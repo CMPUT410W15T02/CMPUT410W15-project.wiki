@@ -1,6 +1,6 @@
 [AJAX Documentation](https://github.com/CMPUT410W15T02/CMPUT410W15-project/wiki/ajax)
 
-[Video Demo](https://github.com/CMPUT410W15T02/CMPUT410W15-project/blob/master/docs/Video%20Demo.mp4)
+[Video Demo](https://youtu.be/MzWb_tQS9DY)
 
 [Test Cases](https://github.com/CMPUT410W15T02/CMPUT410W15-project/wiki/Test-Cases)
 
